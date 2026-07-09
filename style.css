@@ -1,0 +1,75 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* this is nav css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  margin: 0 15px;
+}
+
+.nav-link {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+.nav-link a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: black;
+}
+.common-btn {
+  padding: 18px 36px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* this is banner */
+.banner {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("./assets/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.banner-content {
+  text-align: center;
+  width: 700px;
+}
+
+.banner-content h1 {
+  font-size: 60px;
+  color: white;
+  margin-bottom: 20px;
+}
+.banner-content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  line-height: 30px;
+}
+
+.btn {
+  position: absolute;
+  bottom: 50px;
+  left: 45%;
+}
+
