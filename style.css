@@ -73,3 +73,48 @@
   left: 45%;
 }
 
+/* Meet the speaker  */
+.speaker {
+  margin: 40px;
+}
+.speaker h1 {
+  text-align: center;
+  font-size: 30px;
+}
+.speaker-container {
+  margin: 20px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: center;
+  gap: 30px;
+}
+
+.speaker-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.speaker-card img {
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.speaker-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.speaker-info h4 {
+  color: blue;
+  font-size: 12px;
+}
+.speaker-info h2 {
+  font-size: 20px;
+}
+.speaker-info p {
+  font-size: 14px;
+}
