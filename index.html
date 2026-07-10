@@ -1,18 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Assignment </title>
-    <link rel="stylesheet" href="./style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My First Assignment</title>
+
+    <!-- Google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet" />
+
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./style.css" />
 </head>
 
 <body>
-
     <!-- This is the navbar -->
     <nav class="navbar">
-        <img src="assets/logo.png" alt="">
+        <img src="assets/logo.png" alt="" />
         <ul class="nav-link">
             <li><a href="#">Speakers</a></li>
             <li><a href="#">Schedule</a></li>
@@ -28,9 +40,12 @@
         <section class="banner">
             <div class="banner-content">
                 <h1>Code. <em>Connect</em>. Create</h1>
-                <p>Join 4,000+ engineers, founders, and builders at the premier developer <br>
-                    conference of 2026. Three days of cutting-edge talks, hands-on workshops, <br> and meaningful
-                    connections.
+                <p>
+                    Join 4,000+ engineers, founders, and builders at the premier
+                    developer <br />
+                    conference of 2026. Three days of cutting-edge talks, hands-on
+                    workshops, <br />
+                    and meaningful connections.
                 </p>
                 <button class="common-btn btn">Register Now</button>
             </div>
@@ -41,7 +56,7 @@
             <h1>Meet the Speakers</h1>
             <div class="speaker-container">
                 <div class="speaker-card">
-                    <img src="./assets/andrej.png" alt="">
+                    <img src="./assets/andrej.png" alt="" />
                     <div class="speaker-info">
                         <h4>AI/ML</h4>
                         <h2>Andrej Karpathy</h2>
@@ -50,7 +65,7 @@
                 </div>
 
                 <div class="speaker-card">
-                    <img src="./assets/demis.png" alt="">
+                    <img src="./assets/demis.png" alt="" />
                     <div class="speaker-info">
                         <h4>CLOUD & DEVOPS</h4>
                         <h2>Demis Hassabis</h2>
@@ -58,7 +73,7 @@
                     </div>
                 </div>
                 <div class="speaker-card">
-                    <img src="./assets/gary.png" alt="">
+                    <img src="./assets/gary.png" alt="" />
                     <div class="speaker-info">
                         <h4>FRONTEND</h4>
                         <h2>Gary Marcus</h2>
@@ -66,7 +81,7 @@
                     </div>
                 </div>
                 <div class="speaker-card">
-                    <img src="./assets/mustafa.png" alt="">
+                    <img src="./assets/mustafa.png" alt="" />
                     <div class="speaker-info">
                         <h4>SECURITY</h4>
                         <h2>Mustafa Suleyman</h2>
@@ -75,8 +90,6 @@
                 </div>
             </div>
         </section>
-
-
 
         <!-- This is the Pricing card section  -->
         <section class="card-price">
@@ -89,7 +102,7 @@
                         <h2>$399</h2>
                         <p>per person</p>
                     </div>
-                    <hr>
+                    <hr />
                     <ul class="card-info">
                         <li>Access to all 3 conference days</li>
                         <li>48 curated technical talks</li>
@@ -107,7 +120,7 @@
                         <h2>$749</h2>
                         <p>per person</p>
                     </div>
-                    <hr>
+                    <hr />
                     <ul class="card-info card-pro-info">
                         <li>Everything is Standard</li>
                         <li>Unlimited workshop access</li>
@@ -125,7 +138,7 @@
                         <h2>$5,999</h2>
                         <p>up to 10 people</p>
                     </div>
-                    <hr>
+                    <hr />
                     <ul class="card-info">
                         <li>Everything in Pro (10 seats)</li>
                         <li>Dedicated team lounge access</li>
@@ -134,14 +147,38 @@
                         <li>Rexruitment booth (1 day)</li>
                         <li>Priority customer support</li>
                     </ul>
-                    <button class="card-btn card-team">Contact Us</button>
+                    <button class="card-btn card-team-btn">Contact Us</button>
                 </div>
-
             </div>
-
         </section>
-
     </main>
+
+
+    <!-- Footer section  -->
+    <footer class="footer-container">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="./assets/footer-logo.png" alt="footer-Logo">
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+            <p>© 2026 DevConf. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+
+    </footer>
 
 
 </body>
