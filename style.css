@@ -25,7 +25,7 @@ body {
 }
 .nav-link a {
   text-decoration: none;
-  font-size: 1.2rem;
+  font-size: 1rem;
   color: black;
 }
 .common-btn {
@@ -34,9 +34,16 @@ body {
   color: white;
   border: none;
   border-radius: 10px;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: bold;
   cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.common-btn:hover {
+  background-color: #a18537;
+  border: 2px solid black;
+  font-size: 18px;
 }
 
 /* this is banner */
@@ -147,7 +154,7 @@ body {
 }
 
 .card {
-position: relative;
+  position: relative;
   background: white;
   text-align: left;
   border: 1px solid #e5e7eb;
@@ -257,7 +264,7 @@ position: relative;
 .footer-container {
   /* height: 150px; */
   background-color: #0d1b2a;
-  margin-top: 10px;
+  margin-top: 60px;
   padding: 10px 50px;
 }
 
@@ -329,5 +336,75 @@ position: relative;
 }
 
 .footer-links a:hover {
+  color: #2563eb;
+}
+
+/* Hackathon Section */
+.hackathon {
+  border: 2px solid red;
+  margin: 20px 40px;
+  padding: 20px;
+  text-align: center;
+  background-color: #f8fafc;
+  border-radius: 10px;
+}
+
+.hackathon h2 {
+  font-size: 40px;
+  padding: 10px;
+}
+
+.hackathon-subtitle {
+  color: #6b7280;
+  margin: 10px 20px;
+  padding: 10px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hackathon-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 40px 0;
+}
+
+.hackathon-card {
+  background: white;
+  padding: 25px 8px;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.hackathon-card h3 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.hackathon-card p {
+  color: #4b5563;
+  text-align: center;
+  padding: 10px 15px;
+  line-height: 1.5;
+}
+
+.hackathon-card hr {
+  margin: 20px 10px;
+  border: 1px solid rgba(0, 0, 0, 0.6);
+}
+
+.hackathon-card ul {
+  list-style-type: circle;
+  padding: 10px 25px;
+  text-align: left;
+}
+
+.hackathon-card li {
+  margin-bottom: 10px;
+}
+
+.hackathon-card li::marker {
   color: #2563eb;
 }
