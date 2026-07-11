@@ -21,14 +21,13 @@ body {
 .nav-link {
   list-style: none;
   display: flex;
-  flex: 1;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 30px;
 }
 .nav-link a {
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 1.2rem;
   color: black;
 }
 
