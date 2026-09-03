@@ -193,7 +193,7 @@ The project focuses on:
 
 ## 🔗 Relevant Links
 
-* 🌐 **Live Demo:** Add your GitHub Pages URL
+* 🌐 **Live Demo:** https://bhola16.github.io/MyAssignment_01/
 * 💻 **Source Code:** [MyAssignment_01](https://github.com/bhola16/MyAssignment_01)
 
 ---
